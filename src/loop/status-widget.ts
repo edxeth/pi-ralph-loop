@@ -15,10 +15,10 @@ import { join } from "node:path";
 import type { Theme } from "@earendil-works/pi-coding-agent";
 import type { TUI } from "@earendil-works/pi-tui";
 
-import { parseBundleItemsJson } from "../bundle/index.js";
-import type { BundleItemsFile } from "../bundle/types.js";
-import { getTaskBody, readState } from "../state.js";
-import type { RalphLoopState } from "../types.js";
+import { parseBundleItemsJson } from "../bundle/index.ts";
+import type { BundleItemsFile } from "../bundle/types.ts";
+import { getTaskBody, readState } from "../state.ts";
+import type { RalphLoopState } from "../types.ts";
 import {
 	type BundleProgress,
 	bundleProgress,
@@ -30,8 +30,8 @@ import {
 	type Phase,
 	phaseShimmers,
 	progressTail,
-} from "./status-model.js";
-import { renderStatus, type StatusView } from "./status-render.js";
+} from "./status-model.ts";
+import { renderStatus, type StatusView } from "./status-render.ts";
 
 // Time the elapsed clock stays hidden so instant work doesn't flash a timer.
 const ELAPSED_VISIBLE_AFTER_MS = 5_000;

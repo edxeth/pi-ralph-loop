@@ -1,4 +1,4 @@
-import type { ParsedArgs } from "./types.js";
+import type { ParsedArgs } from "./types.ts";
 
 /** Default maximum iterations if not specified */
 const DEFAULT_MAX_ITERATIONS = 100;

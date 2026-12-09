@@ -1,11 +1,11 @@
 import type { ExtensionContext } from "@earendil-works/pi-coding-agent";
 
-import { updateState } from "../state.js";
-import type { RalphLoopState } from "../types.js";
-import { clearCommandCtx, getCommandCtx } from "./command-context.js";
-import { stopLoopHeartbeat } from "./ownership.js";
-import { clearPendingSessionReplacement } from "./session-transition.js";
-import { clearLoopStatus } from "./status.js";
+import { updateState } from "../state.ts";
+import type { RalphLoopState } from "../types.ts";
+import { clearCommandCtx, getCommandCtx } from "./command-context.ts";
+import { stopLoopHeartbeat } from "./ownership.ts";
+import { clearPendingSessionReplacement } from "./session-transition.ts";
+import { clearLoopStatus } from "./status.ts";
 
 export function finalizeLoop(
 	ctx: ExtensionContext,

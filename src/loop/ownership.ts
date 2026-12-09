@@ -1,7 +1,7 @@
 import { existsSync, statSync } from "node:fs";
 
-import { readState, updateState } from "../state.js";
-import type { RalphLoopState } from "../types.js";
+import { readState, updateState } from "../state.ts";
+import type { RalphLoopState } from "../types.ts";
 
 export const LOOP_OWNER_HEARTBEAT_INTERVAL_MS = 5_000;
 export const LOOP_OWNER_STALE_AFTER_MS = 60_000;

@@ -1,4 +1,4 @@
-import type { BundleItem } from "./types.js";
+import type { BundleItem } from "./types.ts";
 
 type ImmutableItemSnapshot = Array<{
 	category: string;

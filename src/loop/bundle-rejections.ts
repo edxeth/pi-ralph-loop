@@ -3,10 +3,10 @@ import type {
 	ExtensionContext,
 } from "@earendil-works/pi-coding-agent";
 
-import { updateState } from "../state.js";
-import type { RalphLoopState } from "../types.js";
-import type { ControlPromise } from "./control-promise.js";
-import { sendWhenIdle } from "./idle.js";
+import { updateState } from "../state.ts";
+import type { RalphLoopState } from "../types.ts";
+import type { ControlPromise } from "./control-promise.ts";
+import { sendWhenIdle } from "./idle.ts";
 
 const MAX_BUNDLE_REJECTIONS = 5;
 

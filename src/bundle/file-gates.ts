@@ -1,7 +1,7 @@
 import { readFileSync, statSync } from "node:fs";
 
-import { hashSourceDocs, readGitHead } from "./snapshot.js";
-import type { BundleFileGateSnapshot, RalphBundle } from "./types.js";
+import { hashSourceDocs, readGitHead } from "./snapshot.ts";
+import type { BundleFileGateSnapshot, RalphBundle } from "./types.ts";
 
 function evaluateProgressAppend(
 	bundle: RalphBundle,

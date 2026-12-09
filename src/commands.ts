@@ -5,12 +5,12 @@ import type {
 	ExtensionCommandContext,
 } from "@earendil-works/pi-coding-agent";
 
-import { loadRalphBundle } from "./bundle/index.js";
-import { finalizeLoop } from "./loop/finalize.js";
-import { isLoopOwnerActive } from "./loop/ownership.js";
-import { resumeCurrentSession, runLoop } from "./loop-engine.js";
-import { parseArgs } from "./parser.js";
-import { getTaskBody, readState, updateState } from "./state.js";
+import { loadRalphBundle } from "./bundle/index.ts";
+import { finalizeLoop } from "./loop/finalize.ts";
+import { isLoopOwnerActive } from "./loop/ownership.ts";
+import { resumeCurrentSession, runLoop } from "./loop-engine.ts";
+import { parseArgs } from "./parser.ts";
+import { getTaskBody, readState, updateState } from "./state.ts";
 
 const MAX_ITERATION_SUGGESTIONS = [5, 10, 20, 50, 100] as const;
 const MS_PER_SECOND = 1000;

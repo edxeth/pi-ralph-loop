@@ -7,48 +7,48 @@ import type {
 import {
 	snapshotBundleIteration,
 	validateBundlePromise,
-} from "./loop/bundle-gates.js";
-import { rejectBundlePromise } from "./loop/bundle-rejections.js";
-import { getCommandCtx, setCommandCtx } from "./loop/command-context.js";
-import { extractControlPromise } from "./loop/control-promise.js";
-import { finalizeLoop } from "./loop/finalize.js";
-import { sendWhenIdle } from "./loop/idle.js";
+} from "./loop/bundle-gates.ts";
+import { rejectBundlePromise } from "./loop/bundle-rejections.ts";
+import { getCommandCtx, setCommandCtx } from "./loop/command-context.ts";
+import { extractControlPromise } from "./loop/control-promise.ts";
+import { finalizeLoop } from "./loop/finalize.ts";
+import { sendWhenIdle } from "./loop/idle.ts";
 import {
 	areLimitRemindersDisabled,
 	selectLimitReminder,
-} from "./loop/limit-reminders.js";
-import { getLoopApi } from "./loop/api-context.js";
+} from "./loop/limit-reminders.ts";
+import { getLoopApi } from "./loop/api-context.ts";
 import {
 	readCurrentLoopModelState,
 	restoreLoopModelState,
 	updateLoopModelStateFromContext,
-} from "./loop/model-state.js";
+} from "./loop/model-state.ts";
 import {
 	claimLoopOwnership,
 	getLoopOwnerFields,
 	readOwnedRunningState,
 	startLoopHeartbeat,
-} from "./loop/ownership.js";
+} from "./loop/ownership.ts";
 import {
 	armSessionReplacement,
 	beginReplacement,
 	clearPendingSessionReplacement,
 	endReplacement,
 	markReplacementDue,
-} from "./loop/session-transition.js";
+} from "./loop/session-transition.ts";
 import {
 	armProviderWait,
 	isProviderWaitCurrent,
 	supersedeProviderWait,
-} from "./loop/provider-wait.js";
+} from "./loop/provider-wait.ts";
 import {
 	clearLoopNotice,
 	clearLoopStatus,
 	setLoopStatus,
 	showLoopNotice,
-} from "./loop/status.js";
-import { getTaskBody, readState, updateState, writeState } from "./state.js";
-import type { RalphLoopState, RunLoopOptions } from "./types.js";
+} from "./loop/status.ts";
+import { getTaskBody, readState, updateState, writeState } from "./state.ts";
+import type { RalphLoopState, RunLoopOptions } from "./types.ts";
 
 const MAX_PROMISE_NUDGES = 5;
 const MAX_PROVIDER_RECOVERY_NUDGES = 5;

@@ -1,8 +1,8 @@
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
-import { isRecord } from "./schema.js";
-import type { RalphBundle, VerificationGate } from "./types.js";
+import { isRecord } from "./schema.ts";
+import type { RalphBundle, VerificationGate } from "./types.ts";
 
 const VERIFICATION_GATE_TIMEOUT_MS = 120_000;
 const VERIFICATION_GATE_OUTPUT_LIMIT = 4_000;

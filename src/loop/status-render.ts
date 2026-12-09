@@ -19,7 +19,7 @@ import {
 	phaseShimmers,
 	type Rgb,
 	shimmer,
-} from "./status-model.js";
+} from "./status-model.ts";
 
 /** Minimal slice of the pi-tui Theme we depend on (lets tests pass a fake). */
 export interface ThemeLike {

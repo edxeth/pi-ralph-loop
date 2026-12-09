@@ -2,9 +2,9 @@ import type {
 	ExtensionAPI,
 	ExtensionContext,
 } from "@earendil-works/pi-coding-agent";
-import type { RalphLoopState } from "../types.js";
-import { updateState } from "../state.js";
-import { readOwnedRunningState } from "./ownership.js";
+import type { RalphLoopState } from "../types.ts";
+import { updateState } from "../state.ts";
+import { readOwnedRunningState } from "./ownership.ts";
 
 type ThinkingLevel = ReturnType<ExtensionAPI["getThinkingLevel"]>;
 

@@ -9,8 +9,8 @@ import {
 } from "node:fs";
 import path from "node:path";
 
-import { resolveWorkspacePath } from "./paths.js";
-import type { BundleItem, BundleSnapshot, RalphBundle } from "./types.js";
+import { resolveWorkspacePath } from "./paths.ts";
+import type { BundleItem, BundleSnapshot, RalphBundle } from "./types.ts";
 
 function fail(message: string): never {
 	throw new Error(`Invalid Ralph bundle: ${message}`);
