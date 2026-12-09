@@ -1,4 +1,4 @@
-import type { BundleItem, BundleItemsFile, RuntimeContract } from "./types.js";
+import type { BundleItem, BundleItemsFile, RuntimeContract } from "./types.ts";
 
 function fail(message: string): never {
 	throw new Error(`Invalid Ralph bundle: ${message}`);

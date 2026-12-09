@@ -1,6 +1,6 @@
 import type { ExtensionContext } from "@earendil-works/pi-coding-agent";
 import { Text } from "@earendil-works/pi-tui";
-import { createStatusWidget } from "./status-widget.js";
+import { createStatusWidget } from "./status-widget.ts";
 
 const LOOP_NOTICE_WIDGET = "ralph-loop-notice";
 const LOOP_STATUS_WIDGET = "ralph-loop-status";

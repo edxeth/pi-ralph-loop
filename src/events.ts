@@ -3,26 +3,26 @@ import type {
 	ExtensionContext,
 	ToolCallEvent,
 } from "@earendil-works/pi-coding-agent";
-import { finalizeLoop } from "./loop/finalize.js";
+import { finalizeLoop } from "./loop/finalize.ts";
 import {
 	isLoopOwnerActive,
 	readOwnedRunningState,
-} from "./loop/ownership.js";
+} from "./loop/ownership.ts";
 import {
 	handleLoopAgentEnd,
 	handleLoopInput,
 	handleLoopTurnEnd,
-} from "./loop-engine.js";
+} from "./loop-engine.ts";
 import {
 	updateLoopModelStateFromContext,
 	updateLoopSelectedModel,
 	updateLoopThinkingLevel,
-} from "./loop/model-state.js";
+} from "./loop/model-state.ts";
 import {
 	getSessionShutdownGraceMs,
 	isReplacementInFlight,
-} from "./loop/session-transition.js";
-import { readState, updateState } from "./state.js";
+} from "./loop/session-transition.ts";
+import { readState, updateState } from "./state.ts";
 
 const BLOCKED_TOOLS_ENV = "RALPH_BLOCKED_TOOLS";
 

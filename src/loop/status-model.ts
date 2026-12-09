@@ -13,8 +13,8 @@
  * heartbeat / observable-signature staleness, not a fake phase.
  */
 
-import type { BundleItem, BundleItemsFile } from "../bundle/types.js";
-import type { RalphLoopState } from "../types.js";
+import type { BundleItem, BundleItemsFile } from "../bundle/types.ts";
+import type { RalphLoopState } from "../types.ts";
 
 // ── Phase ────────────────────────────────────────────────────────────────
 

@@ -5,10 +5,10 @@ import {
 	evaluateCompleteGate,
 	evaluateNextGate,
 	loadRalphBundle,
-} from "../bundle/index.js";
-import { updateState } from "../state.js";
-import type { RalphLoopState } from "../types.js";
-import { getSnapshot, recordSnapshot } from "./snapshot-store.js";
+} from "../bundle/index.ts";
+import { updateState } from "../state.ts";
+import type { RalphLoopState } from "../types.ts";
+import { getSnapshot, recordSnapshot } from "./snapshot-store.ts";
 
 export function snapshotBundleIteration(
 	cwd: string,

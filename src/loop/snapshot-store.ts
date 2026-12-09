@@ -1,4 +1,4 @@
-import type { RalphLoopState } from "../types.js";
+import type { RalphLoopState } from "../types.ts";
 
 // In-memory authority for pre-iteration bundle snapshots.
 //

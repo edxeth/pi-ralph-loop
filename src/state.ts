@@ -1,7 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import type { RalphLoopState } from "./types.js";
+import type { RalphLoopState } from "./types.ts";
 
 /** Relative path to the state file from project root */
 const STATE_FILE = join(".ralph", "loop.md");

@@ -1,17 +1,17 @@
 import { readFileSync, realpathSync } from "node:fs";
 
-import { validateRequiredFile } from "./paths.js";
-import { parseBundleItemsJson } from "./schema.js";
-import { type RalphBundle, REQUIRED_BUNDLE_FILES } from "./types.js";
+import { validateRequiredFile } from "./paths.ts";
+import { parseBundleItemsJson } from "./schema.ts";
+import { type RalphBundle, REQUIRED_BUNDLE_FILES } from "./types.ts";
 
 export {
 	evaluateBundleCompleteFileGate,
 	evaluateBundleFileGate,
-} from "./file-gates.js";
-export { evaluateCompleteGate, evaluateNextGate } from "./item-gates.js";
-export { parseBundleItemsJson } from "./schema.js";
-export { createBundleSnapshot } from "./snapshot.js";
-export { evaluateVerificationGates } from "./verification-gates.js";
+} from "./file-gates.ts";
+export { evaluateCompleteGate, evaluateNextGate } from "./item-gates.ts";
+export { parseBundleItemsJson } from "./schema.ts";
+export { createBundleSnapshot } from "./snapshot.ts";
+export { evaluateVerificationGates } from "./verification-gates.ts";
 
 export function loadRalphBundle(workspaceRoot: string): RalphBundle {
 	const root = realpathSync(workspaceRoot);

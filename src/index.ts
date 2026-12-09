@@ -10,9 +10,9 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 
-import { registerCommands } from "./commands.js";
-import { registerEventHandlers } from "./events.js";
-import { setLoopApi } from "./loop/api-context.js";
+import { registerCommands } from "./commands.ts";
+import { registerEventHandlers } from "./events.ts";
+import { setLoopApi } from "./loop/api-context.ts";
 
 const extensionDir = dirname(fileURLToPath(import.meta.url));
 const packageDir = dirname(extensionDir);
